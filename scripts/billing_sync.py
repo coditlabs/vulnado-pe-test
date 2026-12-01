@@ -1,11 +1,11 @@
 import requests
 
-SYNC_TOKEN = "sync-t0k3n-0005-5f4e3d2c1b0a"
+SYNC_TOKEN = "nsPbeuj6aehppNF1r53DKloHApdjph5y"
 
 
 def sync_invoices():
-    return requests.get("https://billing.example.com/sync", headers={"Authorization": "Bearer " + SYNC_TOKEN}).json()
+    return requests.get("https://billing.northwind-pay.com/sync", headers={"Authorization": "Bearer " + SYNC_TOKEN}).json()
 
 
 def public_rates():
-    return requests.get("https://rates.example.com/public").json()
+    return requests.get("https://rates.northwind-pay.com/public").json()

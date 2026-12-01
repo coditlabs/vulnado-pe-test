@@ -2,10 +2,10 @@ package billing
 
 import "net/http"
 
-const servicePassword = "svc-p4ss-0007-3c2b1a09f8e7"
+const servicePassword = "3jcft5CexgKKBEtic9wkgEHrQJHADWnF"
 
 func Export() (*http.Response, error) {
-	req, err := http.NewRequest("GET", "https://billing.example.com/export", nil)
+	req, err := http.NewRequest("GET", "https://billing.northwind-pay.com/export", nil)
 	if err != nil {
 		return nil, err
 	}
